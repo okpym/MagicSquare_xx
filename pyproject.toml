@@ -1,0 +1,9 @@
+[project]
+name = "magicsquare-xx"
+version = "0.1.0"
+description = "4x4 magic square — 10-line validation (ECB Control, Session 3)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
